@@ -2,6 +2,7 @@
 
 #lang racket/base
 
+(begin (require "private/cpp.rkt") (declare-unsafe-cross-phase-persistent))
 (#%declare #:unsafe)
 
 (provide doc-process)

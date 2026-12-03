@@ -3,6 +3,7 @@
 
 #lang racket/base
 
+(begin (require "private/cpp.rkt") (declare-unsafe-cross-phase-persistent))
 (#%declare #:unsafe)
 
 (provide empty-doc
@@ -35,7 +36,7 @@
 (require racket/match
          "core.rkt"
          "process.rkt"
-         (for-syntax racket/base
+         (for-syntax (except-in racket/base newline)
                      racket/syntax
                      syntax/parse/pre))
 
