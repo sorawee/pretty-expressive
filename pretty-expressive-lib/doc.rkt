@@ -3,6 +3,7 @@
 
 #lang racket/base
 
+(begin (require "private/cpp.rkt") (declare-unsafe-cross-phase-persistent))
 (#%declare #:unsafe)
 
 (provide doc?
@@ -40,7 +41,7 @@
   (provide (struct-out doc)))
 
 (require racket/match
-         (for-syntax racket/base
+         (for-syntax (except-in racket/base newline) ; `newline` is defined here at phase 0
                      syntax/parse/pre))
 
 ;; We only memoize every memo-weight-limit node.
