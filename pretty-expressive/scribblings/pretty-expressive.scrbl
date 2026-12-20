@@ -26,6 +26,8 @@
 @defmodule[pretty-expressive]
 
 This library implements a pretty expressive printer, following the algorithm presented in @citet[Porncharoenwase23:pretty-expressive].
+The @hyperlink["https://arxiv.org/abs/2310.01530"]{preprint with appendices} and the
+@hyperlink["https://www.youtube.com/watch?v=x3NzxDfl1w4"]{OOPSLA presentation video} are also available.
 The pretty printer is expressive, provably optimal, and practically efficient.
 It is similar to another library @racketmodname[pprint #:indirect], but that library employs a greedy algorithm.
 As a result, @racketmodname[pretty-expressive], when compared to PPrint, is more expressive and optimal, at the cost of being less performant.
